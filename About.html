@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Brown Cup Cafe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: burlywood;
+      color: #4B2E2A;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #4B2E2A;
+      padding: 15px 40px;
+    }
+    .logo img { width: 80px; border-radius: 50%; }
+    .nav-links { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+    .nav-links li a {
+      text-decoration: none;
+      background-color: beige;
+      padding: 8px 15px;
+      border-radius: 20px;
+      color: #4B2E2A;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    .nav-links li a:hover { background-color: #fff; color: #000; transform: scale(1.1); }
+
+    .about-hero {
+      position: relative;
+      height: 50vh;
+      background: url("image/brown.jpg") center/cover no-repeat;
+      display: grid;
+      place-items: center;
+    }
+    .about-hero__overlay {
+      text-align: center;
+      color: beige;
+      background: rgba(75,46,42,.6);
+      padding: 40px 50px;
+      border-radius: 18px;
+    }
+    .about-hero__overlay h1 { margin: 0 0 10px; font-size: 40px; }
+    .about-hero__overlay p { margin: 0 0 16px; font-size: 18px; }
+
+    .btn-primary {
+      display: inline-block;
+      background: beige;
+      color: #4B2E2A;
+      padding: 10px 18px;
+      border-radius: 24px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .about-content {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .about-block {
+      background: #fff;
+      color: #4B2E2A;
+      border-radius: 16px;
+      padding: 35px;
+      line-height: 1.8;
+      box-shadow: 0 6px 16px rgba(0,0,0,.12);
+    }
+    .about-block h2 { margin-top: 0; }
+
+    .values { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .value-card {
+      background: #4B2E2A;
+      color: beige;
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    .stats {
+      max-width: 1000px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      text-align: center;
+    }
+    .stat {
+      background: #fff;
+      border-radius: 16px;
+      padding: 25px;
+    }
+    .stat .num { display: block; font-size: 34px; font-weight: 700; color:#4B2E2A; }
+    .stat .label { font-size: 14px; opacity:.85; }
+
+    .cta {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .cta-box {
+      background: linear-gradient(135deg, #4B2E2A, #6a433e);
+      color: beige;
+      border-radius: 20px;
+      padding: 28px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      background-color: #4B2E2A;
+      color: beige;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .values-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="image/brown cup.jpg" alt="Brown Cup Logo">
+      </div>
+      <ul class="nav-links">
+        <li><a href="Home.html">🏠 Home</a></li>
+        <li><a href="About.html" style="opacity:.85;">ℹ️ About</a></li>
+        <li><a href="Contact.html">📩 Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about-hero">
+    <div class="about-hero__overlay">
+      <h1>Brown Cup Cafe</h1>
+      <p>Good coffee. Cozy vibes. Daily smiles.</p>
+      <a href="Contact.html" class="btn-primary">Visit Us</a>
+    </div>
+  </section>
+
+  <section class="about-content">
+    <div class="about-grid">
+      <div class="about-block">
+        <h2>Our Story</h2>
+        <p>Started with a simple idea: brew quality coffee and make people feel at home. From carefully sourced beans to freshly baked desserts, we craft every cup with love.</p>
+      </div>
+      <div class="about-block">
+        <h2>Our Mission</h2>
+        <p>To be your daily coffee ritual—serving consistent taste, friendly service, and a warm space for study, work, and meet-ups.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="values">
+    <h2 style="text-align:center; margin-bottom:20px;">What We Value</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <h3>Quality</h3>
+        <p>Specialty beans, precise brewing, and fresh ingredients.</p>
+      </div>
+      <div class="value-card">
+        <h3>Comfort</h3>
+        <p>Warm colors, cozy seating, and calm music for focus.</p>
+      </div>
+      <div class="value-card">
+        <h3>Community</h3>
+        <p>We host students, creators, and coffee lovers—everyone’s welcome.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <span class="num">15+</span>
+      <span class="label">Signature Drinks</span>
+    </div>
+    <div class="stat">
+      <span class="num">3</span>
+      <span class="label">Branches</span>
+    </div>
+    <div class="stat">
+      <span class="num">100%</span>
+      <span class="label">Arabica Beans</span>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-box">
+      <h2>Try our Weekly Specials</h2>
+      <p>New flavors, fresh desserts, and happy hours.</p>
+      <a href="Home.html" class="btn-primary">See Menu</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Brown Cup Cafe. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

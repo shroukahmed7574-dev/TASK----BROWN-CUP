@@ -1,0 +1,142 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: burlywood;
+  color: #4B2E2A;
+  animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4B2E2A;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  background-color: beige;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: #4B2E2A;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.1);
+}
+
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.box {
+  background-color: #4B2E2A;
+  color: beige;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+}
+
+.gallery {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.gallery h2 {
+  margin-bottom: 20px;
+  color: #4B2E2A;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.images div {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.images div:hover {
+  transform: scale(1.05);
+}
+
+.images img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.featured {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.featured img {
+  height: 100%;
+  object-fit: cover;
+}
+
+footer {
+  text-align: center;
+  background-color: #4B2E2A;
+  color: beige;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  .images {
+    grid-template-columns: 1fr;
+  }
+
+  .featured {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
